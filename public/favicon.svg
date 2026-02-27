@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#141428"/>
+      <stop offset="100%" stop-color="#0a0a1a"/>
+    </radialGradient>
+
+    <!-- Translucent bubble gradients -->
+    <radialGradient id="b1" cx="38%" cy="32%">
+      <stop offset="0%" stop-color="#d4eaff" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#7eb8f7" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#4a8ad4" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="b2" cx="38%" cy="32%">
+      <stop offset="0%" stop-color="#ffddd4" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#f7a87e" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#d4784a" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="b3" cx="38%" cy="32%">
+      <stop offset="0%" stop-color="#d4ffc8" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#a8f77e" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#6ecf5a" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="b4" cx="38%" cy="32%">
+      <stop offset="0%" stop-color="#e8d4ff" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#a87ef7" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#8a5ad4" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="b5" cx="38%" cy="32%">
+      <stop offset="0%" stop-color="#fff0d4" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#f7e87e" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#d4c85a" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="b6" cx="38%" cy="32%">
+      <stop offset="0%" stop-color="#d4ffea" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#7ef7da" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#5ad4b4" stop-opacity="0.35"/>
+    </radialGradient>
+
+    <!-- Specular highlight -->
+    <radialGradient id="hl" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Pop burst fade -->
+    <radialGradient id="pop" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f77ea8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f77ea8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+
+  <!-- ===== Intact bubbles ===== -->
+
+  <!-- Large blue -->
+  <circle cx="155" cy="175" r="78" fill="url(#b1)" stroke="#7eb8f7" stroke-width="1.5" stroke-opacity="0.4"/>
+  <circle cx="130" cy="147" r="23" fill="url(#hl)"/>
+
+  <!-- Medium orange -->
+  <circle cx="330" cy="135" r="55" fill="url(#b2)" stroke="#f7a87e" stroke-width="1.5" stroke-opacity="0.4"/>
+  <circle cx="312" cy="113" r="17" fill="url(#hl)"/>
+
+  <!-- Large green -->
+  <circle cx="265" cy="320" r="85" fill="url(#b3)" stroke="#a8f77e" stroke-width="1.5" stroke-opacity="0.4"/>
+  <circle cx="238" cy="288" r="26" fill="url(#hl)"/>
+
+  <!-- Small yellow -->
+  <circle cx="115" cy="375" r="40" fill="url(#b5)" stroke="#f7e87e" stroke-width="1.5" stroke-opacity="0.4"/>
+  <circle cx="103" cy="359" r="13" fill="url(#hl)"/>
+
+  <!-- Small lavender -->
+  <circle cx="80" cy="100" r="30" fill="url(#b4)" stroke="#a87ef7" stroke-width="1.5" stroke-opacity="0.4"/>
+  <circle cx="71" cy="87" r="10" fill="url(#hl)"/>
+
+  <!-- Medium mint -->
+  <circle cx="415" cy="390" r="48" fill="url(#b6)" stroke="#7ef7da" stroke-width="1.5" stroke-opacity="0.4"/>
+  <circle cx="400" cy="370" r="15" fill="url(#hl)"/>
+
+  <!-- ===== Popping bubble (rose pink) ===== -->
+  <!-- Expanding ring -->
+  <circle cx="420" cy="210" r="58" fill="none" stroke="#f77ea8" stroke-width="3" stroke-opacity="0.45"/>
+  <!-- Fading fill -->
+  <circle cx="420" cy="210" r="58" fill="url(#pop)"/>
+  <!-- Burst fragments -->
+  <circle cx="455" cy="160" r="5" fill="#f77ea8" opacity="0.7"/>
+  <circle cx="472" cy="200" r="4" fill="#f77ea8" opacity="0.6"/>
+  <circle cx="462" cy="252" r="5" fill="#f77ea8" opacity="0.65"/>
+  <circle cx="380" cy="255" r="4" fill="#f77ea8" opacity="0.55"/>
+  <circle cx="370" cy="172" r="5" fill="#f77ea8" opacity="0.6"/>
+  <circle cx="400" cy="152" r="3.5" fill="#f77ea8" opacity="0.5"/>
+</svg>
